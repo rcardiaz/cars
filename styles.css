@@ -1,0 +1,135 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #aa6868, #333);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.game-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(14, 13, 13, 0.7);
+  box-shadow: 0 0 20px #000;
+}
+
+.game-area {
+  position: relative;
+  margin: 20px auto;
+  width: 300px;
+  height: 500px;
+  background: linear-gradient(#797979, #222);
+  border: 5px solid #5b72cd;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.lane-line {
+  position: absolute;
+  width: 10px;
+  height: 50px;
+  background: white;
+  left: 145px;
+  opacity: 0.7;
+  border-radius: 5px;
+}
+
+.car, .obstacle {
+  position: absolute;
+  width: 50px;
+  height: 90px;
+  border-radius: 10px;
+  box-shadow: 0 5px 0 #b30000;
+}
+
+.car {
+  background: red;
+  bottom: 20px;
+  left: 130px;
+  overflow: hidden;
+  transition: left 0.1s, bottom 0.1s;
+}
+
+.car::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 5px;
+  width: 40px;
+  height: 35px;
+  background: #a3d5ff;
+  border-radius: 5px;
+}
+
+.car-wheel {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: black;
+  border-radius: 50%;
+  bottom: -5px;
+}
+
+.car-wheel.left { left: 0; }
+.car-wheel.right { right: 0; }
+
+.obstacle {
+  background: yellow;
+  border-radius: 10px;
+}
+
+.btn {
+  background: #ff9800;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 5px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #e68a00;
+  transform: scale(1.05);
+}
+
+.info {
+  margin-top: 10px;
+}
+
+.game-over {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff4444;
+  margin: 10px 0;
+  animation: shake 0.5s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
+
+.instructions {
+  background: rgba(255,255,255,0.1);
+  border: 2px solid #ff9800;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+  text-align: left;
+}
+
+/* ❤️ Corazones */
+.heart {
+  color: #ff4444;
+  font-size: 22px;
+  margin: 0 2px;
+}
